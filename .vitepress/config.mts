@@ -408,6 +408,7 @@ function sidebarEngineering(): DefaultTheme.SidebarItem[] {
 
 function sidebarAlg(): DefaultTheme.SidebarItem[] {
     return [
+        { text: "前言", link: "/base-alg/前言" },
         {
             text: "数据结构",
             base: "/base-alg/",
@@ -415,8 +416,7 @@ function sidebarAlg(): DefaultTheme.SidebarItem[] {
                 { text: "单向链表", link: "单向链表" },
                 { text: "双向链表", link: "双向链表" },
                 { text: "哈希表", link: "哈希表" },
-                { text: "堆/栈/队列", link: "堆_栈_队列" },
-                { text: "字符串", link: "字符串" },
+                { text: "堆/栈/队列", link: "堆_栈_队列" }
             ],
         },
         {
@@ -435,6 +435,8 @@ function sidebarAlg(): DefaultTheme.SidebarItem[] {
             base: "/base-alg/",
             items: [
                 { text: "背包问题", link: "背包问题" },
+                { text: "字符串问题", link: "字符串问题" },
+                { text: "排序", link: "排序" },
             ],
         },
         {
