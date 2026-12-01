@@ -416,7 +416,13 @@ function sidebarAlg(): DefaultTheme.SidebarItem[] {
                 { text: "单向链表", link: "单向链表" },
                 { text: "双向链表", link: "双向链表" },
                 { text: "哈希表", link: "哈希表" },
-                { text: "堆/栈/队列", link: "堆_栈_队列" }
+                {
+                    text: "树",
+                    items: [
+                        { text: "二叉树", link: "二叉树" },
+                    ],
+                },
+                { text: "栈", link: "栈" }
             ],
         },
         {
