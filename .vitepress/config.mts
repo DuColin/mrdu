@@ -418,6 +418,7 @@ function sidebarAlg(): DefaultTheme.SidebarItem[] {
                 { text: "哈希表", link: "哈希表" },
                 {
                     text: "树",
+                    link: "树",
                     items: [
                         { text: "二叉树", link: "二叉树" },
                     ],
